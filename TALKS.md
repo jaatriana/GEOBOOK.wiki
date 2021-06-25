@@ -1,0 +1,2 @@
+- Análisis Sísmico y Modelos Numéricos - Modelación en FEM, Workshop de Relaves, Sfriso, 2020 https://www.youtube.com/watch?v=9J9zohwSX0g
+- Estimación Probabilística de Peligro Sísmico en Excavaciones Subterráneas, Jarufe, 2021  https://www.youtube.com/watch?v=FZSDMQpLFXk
