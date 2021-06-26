@@ -32,6 +32,7 @@ GEOTECNICA UCHILE https://www.youtube.com/channel/UC_Rxw1aNzdtZwjqKq410CJQ/featu
 
 ## PAPERS
 - Overview of Constitutive Models For Soils, Lade 2005, https://www.researchgate.net/publication/268592022_Overview_of_Constitutive_Models_For_Soils
+https://cedb.asce.org/CEDBsearch/chapter.jsp?isbn=978-0-87262-761-1
 
 ## WEBSITES
 - SOFTWARE UNDERGROUND https://softwareunderground.org/
