@@ -1,6 +1,9 @@
 
 GEOTECNICA UCHILE https://www.youtube.com/channel/UC_Rxw1aNzdtZwjqKq410CJQ/featured #youtubechannel
-
+http://geoserver.ing.puc.cl/info/spip.php?rubrique19
+http://ingenieriacivil.cedex.es/index.php/ingenieria-civil/article/view/337
+http://ingenieriacivil.cedex.es/
+http://ingenieriacivil.cedex.es/index.php/ingenieria-civil/search/search
 
 ## COURSES
 
